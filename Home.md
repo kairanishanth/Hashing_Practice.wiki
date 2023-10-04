@@ -1,4 +1,8 @@
 Welcome to the Hashing_Practice wiki!
+
+
+
+
 #Counting frequencies of array elements
 # Input :  arr[] = {10, 20, 20, 10, 10, 20, 5, 20}
 # Output : 10 3
